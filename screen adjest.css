@@ -1,0 +1,75 @@
+.box{
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+    display:flex ;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+.card1{
+    width: 250px;
+    height:300px ;
+    background-color: green;
+    margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card1 img{
+    width: 100%;
+    height: 100%;
+}
+.card2{
+    width: 250px;
+    height:300px ;
+    background-color: yellow;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card3{
+    width: 250px;
+    height:300px ;
+    background-color: orange;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card4{
+    width: 250px;
+    height:300px ;
+    background-color:gray;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card5{
+    width: 250px;
+    height:300px ;
+    background-color: brown;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card6{
+    width: 250px;
+    height:300px ;
+    background-color:cornflowerblue ;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}.card7{
+    width: 250px;
+    height:300px ;
+    background-color:darkorchid;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card8{
+    width: 250px;
+    height:300px ;
+    background-color:darkkhaki;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
+.card9{
+    width: 250px;
+    height:300px ;
+    background-color:cadetblue;
+     margin-top: 7px;
+    margin-bottom: 5px;
+}
